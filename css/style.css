@@ -837,6 +837,11 @@ button {
   display: none;
 }
 
+.media-frame.is-loaded .media-placeholder {
+  opacity: 0;
+  pointer-events: none;
+}
+
 .media-placeholder {
   position: absolute;
   inset: 0;
@@ -855,6 +860,10 @@ button {
   height: 64px;
   border-radius: 14px;
   border: 1.5px solid var(--frame-color, var(--border-strong));
+}
+
+.avatar-frame img {
+  object-position: center 18%;
 }
 
 .avatar-frame.is-small {
@@ -925,6 +934,12 @@ button {
   height: 48px;
   border-radius: 12px;
   border: 1.5px solid var(--frame-color, var(--accent-doom));
+  background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.08), #090d13);
+}
+
+.faction-logo-frame img {
+  object-fit: contain;
+  padding: 5px;
 }
 
 .faction-logo-placeholder {

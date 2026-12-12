@@ -240,6 +240,7 @@ export function bindImageFallbacks(container) {
       img.hidden = true;
       const wrapper = img.closest('.media-frame');
       if (wrapper) {
+        wrapper.classList.remove('is-loaded');
         wrapper.classList.add('is-fallback');
       }
     };
@@ -249,6 +250,7 @@ export function bindImageFallbacks(container) {
       const wrapper = img.closest('.media-frame');
       if (wrapper) {
         wrapper.classList.remove('is-fallback');
+        wrapper.classList.add('is-loaded');
       }
     };
 
