@@ -1,0 +1,77 @@
+category,id,label,file_name,relative_path,recommended_size,priority,search_keyword,collected
+characters,CHAR_STEVE,스티브 로저스 (노마드 (원조 캡틴 아메리카)),CHAR_STEVE.webp,./assets/images/characters/CHAR_STEVE.webp,"1:1 (512x512, .webp)",필수,스티브 로저스 노마드 (원조 캡틴 아메리카) MCU 프로필,N
+characters,CHAR_THOR,토르 오딘슨 (토르),CHAR_THOR.webp,./assets/images/characters/CHAR_THOR.webp,"1:1 (512x512, .webp)",필수,토르 오딘슨 토르 MCU 프로필,N
+characters,CHAR_SAM,샘 윌슨 (캡틴 아메리카 (구 팔콘)),CHAR_SAM.webp,./assets/images/characters/CHAR_SAM.webp,"1:1 (512x512, .webp)",필수,샘 윌슨 캡틴 아메리카 (구 팔콘) MCU 프로필,N
+characters,CHAR_SCOTT,스콧 랭 (앤트맨),CHAR_SCOTT.webp,./assets/images/characters/CHAR_SCOTT.webp,"1:1 (512x512, .webp)",필수,스콧 랭 앤트맨 MCU 프로필,N
+characters,CHAR_SHANG,쉬 샹치 (샹치),CHAR_SHANG.webp,./assets/images/characters/CHAR_SHANG.webp,"1:1 (512x512, .webp)",필수,쉬 샹치 샹치 MCU 프로필,N
+characters,CHAR_JOAQUIN,호아킨 토레스 (팔콘 (2대)),CHAR_JOAQUIN.webp,./assets/images/characters/CHAR_JOAQUIN.webp,"1:1 (512x512, .webp)",필수,호아킨 토레스 팔콘 (2대) MCU 프로필,N
+characters,CHAR_BUCKY,버키 반즈 (윈터 솔져),CHAR_BUCKY.webp,./assets/images/characters/CHAR_BUCKY.webp,"1:1 (512x512, .webp)",필수,버키 반즈 윈터 솔져 MCU 프로필,N
+characters,CHAR_YELENA,옐레나 벨로바 (블랙 위도우 (2대)),CHAR_YELENA.webp,./assets/images/characters/CHAR_YELENA.webp,"1:1 (512x512, .webp)",필수,옐레나 벨로바 블랙 위도우 (2대) MCU 프로필,N
+characters,CHAR_ALEXEI,알렉세이 쇼스타코프 (레드 가디언),CHAR_ALEXEI.webp,./assets/images/characters/CHAR_ALEXEI.webp,"1:1 (512x512, .webp)",필수,알렉세이 쇼스타코프 레드 가디언 MCU 프로필,N
+characters,CHAR_WALKER,존 워커 (U.S. 에이전트),CHAR_WALKER.webp,./assets/images/characters/CHAR_WALKER.webp,"1:1 (512x512, .webp)",필수,존 워커 U.S. 에이전트 MCU 프로필,N
+characters,CHAR_AVA,에이바 스타 (고스트),CHAR_AVA.webp,./assets/images/characters/CHAR_AVA.webp,"1:1 (512x512, .webp)",필수,에이바 스타 고스트 MCU 프로필,N
+characters,CHAR_BOB,로버트 '밥' 레이놀즈 (센트리),CHAR_BOB.webp,./assets/images/characters/CHAR_BOB.webp,"1:1 (512x512, .webp)",필수,로버트 '밥' 레이놀즈 센트리 MCU 프로필,N
+characters,CHAR_SHURI,슈리 (블랙 팬서 (2대)),CHAR_SHURI.webp,./assets/images/characters/CHAR_SHURI.webp,"1:1 (512x512, .webp)",필수,슈리 블랙 팬서 (2대) MCU 프로필,N
+characters,CHAR_MBAKU,음바쿠 (와칸다 국왕),CHAR_MBAKU.webp,./assets/images/characters/CHAR_MBAKU.webp,"1:1 (512x512, .webp)",필수,음바쿠 와칸다 국왕 MCU 프로필,N
+characters,CHAR_NAMOR,쿠쿨칸 (네이머),CHAR_NAMOR.webp,./assets/images/characters/CHAR_NAMOR.webp,"1:1 (512x512, .webp)",필수,쿠쿨칸 네이머 MCU 프로필,N
+characters,CHAR_NAMORA,나모라 (탈로칸 정예 전사),CHAR_NAMORA.webp,./assets/images/characters/CHAR_NAMORA.webp,"1:1 (512x512, .webp)",필수,나모라 탈로칸 정예 전사 MCU 프로필,N
+characters,CHAR_ATTUMA,아투마 (탈로칸 최정예 전사),CHAR_ATTUMA.webp,./assets/images/characters/CHAR_ATTUMA.webp,"1:1 (512x512, .webp)",필수,아투마 탈로칸 최정예 전사 MCU 프로필,N
+characters,CHAR_REED,리드 리처즈 (미스터 판타스틱),CHAR_REED.webp,./assets/images/characters/CHAR_REED.webp,"1:1 (512x512, .webp)",필수,리드 리처즈 미스터 판타스틱 MCU 프로필,N
+characters,CHAR_SUE,수 스톰 (인비저블 우먼),CHAR_SUE.webp,./assets/images/characters/CHAR_SUE.webp,"1:1 (512x512, .webp)",필수,수 스톰 인비저블 우먼 MCU 프로필,N
+characters,CHAR_JOHNNY,조니 스톰 (휴먼 토치),CHAR_JOHNNY.webp,./assets/images/characters/CHAR_JOHNNY.webp,"1:1 (512x512, .webp)",필수,조니 스톰 휴먼 토치 MCU 프로필,N
+characters,CHAR_BEN,벤 그림 (씽),CHAR_BEN.webp,./assets/images/characters/CHAR_BEN.webp,"1:1 (512x512, .webp)",필수,벤 그림 씽 MCU 프로필,N
+characters,CHAR_XAVIER,찰스 자비에 (프로페서 X),CHAR_XAVIER.webp,./assets/images/characters/CHAR_XAVIER.webp,"1:1 (512x512, .webp)",필수,찰스 자비에 프로페서 X MCU 프로필,N
+characters,CHAR_MAGNETO,에릭 랜셔 (매그니토),CHAR_MAGNETO.webp,./assets/images/characters/CHAR_MAGNETO.webp,"1:1 (512x512, .webp)",필수,에릭 랜셔 매그니토 MCU 프로필,N
+characters,CHAR_CYCLOPS,스콧 서머스 (사이클롭스),CHAR_CYCLOPS.webp,./assets/images/characters/CHAR_CYCLOPS.webp,"1:1 (512x512, .webp)",필수,스콧 서머스 사이클롭스 MCU 프로필,N
+characters,CHAR_BEAST,행크 맥코이 (비스트),CHAR_BEAST.webp,./assets/images/characters/CHAR_BEAST.webp,"1:1 (512x512, .webp)",필수,행크 맥코이 비스트 MCU 프로필,N
+characters,CHAR_MYSTIQUE,레이븐 다크홀름 (미스틱),CHAR_MYSTIQUE.webp,./assets/images/characters/CHAR_MYSTIQUE.webp,"1:1 (512x512, .webp)",필수,레이븐 다크홀름 미스틱 MCU 프로필,N
+characters,CHAR_NIGHTCRAWLER,커트 바그너 (나이트크롤러),CHAR_NIGHTCRAWLER.webp,./assets/images/characters/CHAR_NIGHTCRAWLER.webp,"1:1 (512x512, .webp)",필수,커트 바그너 나이트크롤러 MCU 프로필,N
+characters,CHAR_GAMBIT,레미 르보 (갬빗),CHAR_GAMBIT.webp,./assets/images/characters/CHAR_GAMBIT.webp,"1:1 (512x512, .webp)",필수,레미 르보 갬빗 MCU 프로필,N
+characters,CHAR_LOKI,로키 라우페이슨 (신 로키 (이야기의 신)),CHAR_LOKI.webp,./assets/images/characters/CHAR_LOKI.webp,"1:1 (512x512, .webp)",필수,로키 라우페이슨 신 로키 (이야기의 신) MCU 프로필,N
+characters,CHAR_MOBIUS,모비우스 M. 모비우스 (TVA 요원),CHAR_MOBIUS.webp,./assets/images/characters/CHAR_MOBIUS.webp,"1:1 (512x512, .webp)",필수,모비우스 M. 모비우스 TVA 요원 MCU 프로필,N
+characters,CHAR_DOOM,빅터 본 둠 (닥터 둠),CHAR_DOOM.webp,./assets/images/characters/CHAR_DOOM.webp,"1:1 (512x512, .webp)",필수,빅터 본 둠 닥터 둠 MCU 프로필,N
+characters,CHAR_THANOS,타노스 (매드 타이탄),CHAR_THANOS.webp,./assets/images/characters/CHAR_THANOS.webp,"1:1 (512x512, .webp)",권장,타노스 매드 타이탄 MCU 프로필,N
+characters,CHAR_TONY,토니 스타크 (아이언맨),CHAR_TONY.webp,./assets/images/characters/CHAR_TONY.webp,"1:1 (512x512, .webp)",권장,토니 스타크 아이언맨 MCU 프로필,N
+characters,CHAR_NATASHA,나타샤 로마노프 (블랙 위도우 (1대)),CHAR_NATASHA.webp,./assets/images/characters/CHAR_NATASHA.webp,"1:1 (512x512, .webp)",권장,나타샤 로마노프 블랙 위도우 (1대) MCU 프로필,N
+characters,CHAR_TCHALLA,트찰라 (블랙 팬서 (1대)),CHAR_TCHALLA.webp,./assets/images/characters/CHAR_TCHALLA.webp,"1:1 (512x512, .webp)",권장,트찰라 블랙 팬서 (1대) MCU 프로필,N
+characters,CHAR_BRUCE,브루스 배너 (헐크),CHAR_BRUCE.webp,./assets/images/characters/CHAR_BRUCE.webp,"1:1 (512x512, .webp)",권장,브루스 배너 헐크 MCU 프로필,N
+characters,CHAR_STRANGE,스티븐 스트레인지 (닥터 스트레인지),CHAR_STRANGE.webp,./assets/images/characters/CHAR_STRANGE.webp,"1:1 (512x512, .webp)",권장,스티븐 스트레인지 닥터 스트레인지 MCU 프로필,N
+posters,MOV_IRONMAN1,아이언맨 (2008),MOV_IRONMAN1.webp,./assets/images/posters/MOV_IRONMAN1.webp,"2:3 (400x600, .webp)",최초등장,아이언맨 2008 공식 포스터,N
+posters,MOV_IH,인크레더블 헐크 (2008),MOV_IH.webp,./assets/images/posters/MOV_IH.webp,"2:3 (400x600, .webp)",최초등장,인크레더블 헐크 2008 공식 포스터,N
+posters,MOV_IRONMAN2,아이언맨 2 (2010),MOV_IRONMAN2.webp,./assets/images/posters/MOV_IRONMAN2.webp,"2:3 (400x600, .webp)",최초등장,아이언맨 2 2010 공식 포스터,N
+posters,MOV_CA1,퍼스트 어벤져 (2011),MOV_CA1.webp,./assets/images/posters/MOV_CA1.webp,"2:3 (400x600, .webp)",필수,퍼스트 어벤져 2011 공식 포스터,N
+posters,MOV_THOR1,토르: 천둥의 신 (2011),MOV_THOR1.webp,./assets/images/posters/MOV_THOR1.webp,"2:3 (400x600, .webp)",권장,토르: 천둥의 신 2011 공식 포스터,N
+posters,MOV_AVG1,어벤져스 (2012),MOV_AVG1.webp,./assets/images/posters/MOV_AVG1.webp,"2:3 (400x600, .webp)",필수,어벤져스 2012 공식 포스터,N
+posters,MOV_CA2,캡틴 아메리카: 윈터 솔져 (2014),MOV_CA2.webp,./assets/images/posters/MOV_CA2.webp,"2:3 (400x600, .webp)",필수,캡틴 아메리카: 윈터 솔져 2014 공식 포스터,N
+posters,MOV_AVG2,어벤져스: 에이지 오브 울트론 (2015),MOV_AVG2.webp,./assets/images/posters/MOV_AVG2.webp,"2:3 (400x600, .webp)",권장,어벤져스: 에이지 오브 울트론 2015 공식 포스터,N
+posters,MOV_AM1,앤트맨 (2015),MOV_AM1.webp,./assets/images/posters/MOV_AM1.webp,"2:3 (400x600, .webp)",최초등장,앤트맨 2015 공식 포스터,N
+posters,MOV_CA3,캡틴 아메리카: 시빌 워 (2016),MOV_CA3.webp,./assets/images/posters/MOV_CA3.webp,"2:3 (400x600, .webp)",필수,캡틴 아메리카: 시빌 워 2016 공식 포스터,N
+posters,MOV_DS1,닥터 스트레인지 (2016),MOV_DS1.webp,./assets/images/posters/MOV_DS1.webp,"2:3 (400x600, .webp)",최초등장,닥터 스트레인지 2016 공식 포스터,N
+posters,MOV_BP1,블랙 팬서 (2018),MOV_BP1.webp,./assets/images/posters/MOV_BP1.webp,"2:3 (400x600, .webp)",권장,블랙 팬서 2018 공식 포스터,N
+posters,MOV_AVG3,어벤져스: 인피니티 워 (2018),MOV_AVG3.webp,./assets/images/posters/MOV_AVG3.webp,"2:3 (400x600, .webp)",필수,어벤져스: 인피니티 워 2018 공식 포스터,N
+posters,MOV_AM2,앤트맨과 와스프 (2018),MOV_AM2.webp,./assets/images/posters/MOV_AM2.webp,"2:3 (400x600, .webp)",최초등장,앤트맨과 와스프 2018 공식 포스터,N
+posters,MOV_AVG4,어벤져스: 엔드게임 (+2026 앙코르) (2019 / 2026),MOV_AVG4.webp,./assets/images/posters/MOV_AVG4.webp,"2:3 (400x600, .webp)",필수,어벤져스: 엔드게임 (+2026 앙코르) 2019 / 2026 공식 포스터,N
+posters,DRM_LOKI,로키 (시즌 1~2) (2021 / 2023),DRM_LOKI.webp,./assets/images/posters/DRM_LOKI.webp,"2:3 (400x600, .webp)",필수,로키 (시즌 1~2) 2021 / 2023 공식 포스터,N
+posters,MOV_BW,블랙 위도우 (2021),MOV_BW.webp,./assets/images/posters/MOV_BW.webp,"2:3 (400x600, .webp)",권장,블랙 위도우 2021 공식 포스터,N
+posters,DRM_TFWS,팔콘과 윈터 솔져 (2021),DRM_TFWS.webp,./assets/images/posters/DRM_TFWS.webp,"2:3 (400x600, .webp)",권장,팔콘과 윈터 솔져 2021 공식 포스터,N
+posters,MOV_SHANG,샹치와 텐 링즈의 전설 (2021),MOV_SHANG.webp,./assets/images/posters/MOV_SHANG.webp,"2:3 (400x600, .webp)",최초등장,샹치와 텐 링즈의 전설 2021 공식 포스터,N
+posters,MOV_DS2,닥터 스트레인지: 대혼돈의 멀티버스 (2022),MOV_DS2.webp,./assets/images/posters/MOV_DS2.webp,"2:3 (400x600, .webp)",필수,닥터 스트레인지: 대혼돈의 멀티버스 2022 공식 포스터,N
+posters,MOV_BP2,블랙 팬서: 와칸다 포에버 (2022),MOV_BP2.webp,./assets/images/posters/MOV_BP2.webp,"2:3 (400x600, .webp)",필수,블랙 팬서: 와칸다 포에버 2022 공식 포스터,N
+posters,MOV_MARVELS,더 마블스 (2023),MOV_MARVELS.webp,./assets/images/posters/MOV_MARVELS.webp,"2:3 (400x600, .webp)",권장,더 마블스 2023 공식 포스터,N
+posters,MOV_DP3,데드풀과 울버린 (2024),MOV_DP3.webp,./assets/images/posters/MOV_DP3.webp,"2:3 (400x600, .webp)",필수,데드풀과 울버린 2024 공식 포스터,N
+posters,MOV_CA4,캡틴 아메리카: 브레이브 뉴 월드 (2025),MOV_CA4.webp,./assets/images/posters/MOV_CA4.webp,"2:3 (400x600, .webp)",필수,캡틴 아메리카: 브레이브 뉴 월드 2025 공식 포스터,N
+posters,MOV_TB,썬더볼츠* (2025),MOV_TB.webp,./assets/images/posters/MOV_TB.webp,"2:3 (400x600, .webp)",필수,썬더볼츠* 2025 공식 포스터,N
+posters,MOV_F4,판타스틱 4: 새로운 출발 (2025),MOV_F4.webp,./assets/images/posters/MOV_F4.webp,"2:3 (400x600, .webp)",필수,판타스틱 4: 새로운 출발 2025 공식 포스터,N
+posters,MOV_SM4,스파이더맨: 브랜드 뉴 데이 (2026),MOV_SM4.webp,./assets/images/posters/MOV_SM4.webp,"2:3 (400x600, .webp)",권장,스파이더맨: 브랜드 뉴 데이 2026 공식 포스터,N
+posters,MOV_DOOMSDAY,어벤져스: 둠스데이 (2026),MOV_DOOMSDAY.webp,./assets/images/posters/MOV_DOOMSDAY.webp,"2:3 (400x600, .webp)",필수,어벤져스: 둠스데이 2026 공식 포스터,N
+posters,MOV_XMEN1,엑스맨 (2000),MOV_XMEN1.webp,./assets/images/posters/MOV_XMEN1.webp,"2:3 (400x600, .webp)",최초등장,엑스맨 2000 공식 포스터,N
+posters,MOV_XMEN2,엑스맨 2 (2003),MOV_XMEN2.webp,./assets/images/posters/MOV_XMEN2.webp,"2:3 (400x600, .webp)",최초등장,엑스맨 2 2003 공식 포스터,N
+posters,MOV_XMEN3,엑스맨: 최후의 전쟁 (2006),MOV_XMEN3.webp,./assets/images/posters/MOV_XMEN3.webp,"2:3 (400x600, .webp)",최초등장,엑스맨: 최후의 전쟁 2006 공식 포스터,N
+factions,FAC_AVG,어벤져스 (메인 지구),FAC_AVG.png,./assets/images/factions/FAC_AVG.png,"1:1 (256x256 투명배경, .png)",선택,어벤져스 마블 로고 엠블럼 png,N
+factions,FAC_NEW_AVG,뉴 어벤져스 (메인 지구),FAC_NEW_AVG.png,./assets/images/factions/FAC_NEW_AVG.png,"1:1 (256x256 투명배경, .png)",선택,뉴 어벤져스 마블 로고 엠블럼 png,N
+factions,FAC_WAKANDA,와칸다 & 탈로칸 (메인 지구),FAC_WAKANDA.png,./assets/images/factions/FAC_WAKANDA.png,"1:1 (256x256 투명배경, .png)",선택,와칸다 & 탈로칸 마블 로고 엠블럼 png,N
+factions,FAC_F4,판타스틱 4 (판타스틱 4 유니버스),FAC_F4.png,./assets/images/factions/FAC_F4.png,"1:1 (256x256 투명배경, .png)",선택,판타스틱 4 마블 로고 엠블럼 png,N
+factions,FAC_XMEN,엑스맨 (엑스맨 유니버스),FAC_XMEN.png,./assets/images/factions/FAC_XMEN.png,"1:1 (256x256 투명배경, .png)",선택,엑스맨 마블 로고 엠블럼 png,N
+factions,FAC_TVA,TVA (시간선 밖 (TVA)),FAC_TVA.png,./assets/images/factions/FAC_TVA.png,"1:1 (256x256 투명배경, .png)",선택,TVA 마블 로고 엠블럼 png,N
+factions,FAC_VILLAIN,닥터 둠 & 빌런 진영 (라트베리아 / 위협 세력),FAC_VILLAIN.png,./assets/images/factions/FAC_VILLAIN.png,"1:1 (256x256 투명배경, .png)",선택,닥터 둠 & 빌런 진영 마블 로고 엠블럼 png,N
+factions,FAC_LEGACY,과거 핵심 영웅 (메인 지구 (과거/연계)),FAC_LEGACY.png,./assets/images/factions/FAC_LEGACY.png,"1:1 (256x256 투명배경, .png)",선택,과거 핵심 영웅 마블 로고 엠블럼 png,N
