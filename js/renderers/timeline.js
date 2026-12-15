@@ -28,15 +28,18 @@ function formatBranchBadgeLabel(branches) {
   return `멀티버스 접점: ${firstLabel} 외 ${branches.length - 1}건`;
 }
 
-function renderImpactBox(arc, factionColor, charName) {
+function renderImpactBox(arc, factionColor, charName, isSpoiler = false) {
   if (!arc) return '';
+  const spoilerAttr = isSpoiler
+    ? ' class="impact-text spoiler-target" tabindex="0" role="button" title="클릭하여 스포일러 확인"'
+    : ' class="impact-text"';
   return `
     <div class="impact-box" style="--impact-color: ${escapeHtml(factionColor)}">
       <div class="impact-header">
         <span class="phase-pill">${escapeHtml(arc.phase_label)}</span>
         <span class="impact-label">${escapeHtml(charName)}의 개인 변화</span>
       </div>
-      <p class="impact-text">${escapeHtml(arc.personal_impact)}</p>
+      <p${spoilerAttr}>${escapeHtml(arc.personal_impact)}</p>
     </div>
   `;
 }
@@ -213,15 +216,17 @@ export function renderTimeline(container, context) {
                                           const brMovie = data.movieMap.get(br.movie_id);
                                           const brColor = getUniverseColor(br.universe_id);
                                           const brArc = charArcMap ? charArcMap.get(br.event_id) : null;
+                                          const brSpoiler = Boolean(br.is_spoiler);
                                           return `
                                             <article class="branch-card" style="--branch-color: ${escapeHtml(brColor)}">
                                               <div class="branch-meta">
                                                 <span class="branch-universe-badge">${escapeHtml(br.universe_id)}</span>
                                                 <span class="branch-year">${escapeHtml(br.display_year)}</span>
+                                                ${brSpoiler ? '<span class="spoiler-badge">스포일러</span>' : ''}
                                               </div>
                                               <h4 class="branch-title">${escapeHtml(br.title)}</h4>
-                                              <p class="branch-summary">${escapeHtml(br.summary)}</p>
-                                              ${selectedChar ? renderImpactBox(brArc, selectedColor, selectedChar.name) : ''}
+                                              <p class="branch-summary${brSpoiler ? ' spoiler-target' : ''}"${brSpoiler ? ' tabindex="0" role="button" title="클릭하여 스포일러 확인"' : ''}>${escapeHtml(br.summary)}</p>
+                                              ${selectedChar ? renderImpactBox(brArc, selectedColor, selectedChar.name, brSpoiler) : ''}
                                               <div class="event-footer">
                                                 ${
                                                   brMovie
@@ -242,6 +247,7 @@ export function renderTimeline(container, context) {
                           `
                           : '';
 
+                      const isSpoiler = Boolean(evt.is_spoiler);
                       return `
                         <div class="timeline-item ${isCore ? 'is-core' : 'is-detail'}">
                           <span class="timeline-node" aria-hidden="true"></span>
@@ -250,12 +256,13 @@ export function renderTimeline(container, context) {
                               <div class="event-meta-left">
                                 <span class="year-badge">${escapeHtml(evt.display_year)}</span>
                                 <span class="importance-badge ${isCore ? 'core' : 'detail'}">${isCore ? '핵심' : '상세'}</span>
+                                ${isSpoiler ? '<span class="spoiler-badge">스포일러</span>' : ''}
                               </div>
                               <span class="branch-year">${escapeHtml(formatUniverseShort(evt.universe_id))}</span>
                             </div>
                             <h3 class="event-title">${escapeHtml(evt.title)}</h3>
-                            <p class="event-summary">${escapeHtml(evt.summary)}</p>
-                            ${selectedChar ? renderImpactBox(mainArc, selectedColor, selectedChar.name) : ''}
+                            <p class="event-summary${isSpoiler ? ' spoiler-target' : ''}"${isSpoiler ? ' tabindex="0" role="button" title="클릭하여 스포일러 확인"' : ''}>${escapeHtml(evt.summary)}</p>
+                            ${selectedChar ? renderImpactBox(mainArc, selectedColor, selectedChar.name, isSpoiler) : ''}
                             <div class="event-footer">
                               ${
                                 movie
@@ -376,6 +383,20 @@ export function renderTimeline(container, context) {
   container.querySelectorAll('[data-go-char]').forEach((btn) => {
     btn.addEventListener('click', () => {
       actions.goToCharacter(btn.dataset.goChar);
+    });
+  });
+
+  container.querySelectorAll('.spoiler-target').forEach((el) => {
+    const toggleReveal = () => {
+      if (!document.documentElement.classList.contains('spoiler-blur-active')) return;
+      el.classList.toggle('revealed');
+    };
+    el.addEventListener('click', toggleReveal);
+    el.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleReveal();
+      }
     });
   });
 

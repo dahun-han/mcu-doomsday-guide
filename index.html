@@ -4,19 +4,89 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0a0e14" />
-  <meta name="description" content="어벤져스: 둠스데이 관람 전 MCU 입문자를 위한 세계관 연표, 등장인물 생애, 핵심 작품 및 멀티버스 6대 세력 가이드" />
-  <title>MCU 세계관 가이드 — 어벤져스: 둠스데이 입문 연표</title>
+  <meta name="description" content="어벤져스: 둠스데이 관람 전 필수 사건 연표, 주요 인물 생애, 멀티버스 세력 구도를 한눈에 정리한 가이드" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MCU 세계관 연표 — 어벤져스: 둠스데이 입문 가이드" />
+  <meta property="og:description" content="어벤져스: 둠스데이 관람 전 필수 사건 연표, 주요 인물 생애, 멀티버스 세력 구도를 한눈에 정리한 가이드" />
+  <meta property="og:url" content="https://dahun-han.github.io/mcu-doomsday-guide/" />
+  <meta property="og:image" content="https://dahun-han.github.io/mcu-doomsday-guide/assets/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MCU 세계관 연표 — 어벤져스: 둠스데이 입문 가이드" />
+  <meta name="twitter:description" content="어벤져스: 둠스데이 관람 전 필수 사건 연표, 주요 인물 생애, 멀티버스 세력 구도를 한눈에 정리한 가이드" />
+  <meta name="twitter:image" content="https://dahun-han.github.io/mcu-doomsday-guide/assets/images/og-image.png" />
+  <title>MCU 세계관 연표 — 어벤져스: 둠스데이 입문 가이드</title>
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('mcu_theme');
+        var theme = savedTheme === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        var themeMeta = document.querySelector('meta[name="theme-color"]');
+        if (themeMeta) {
+          themeMeta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0a0e14');
+        }
+        var savedSpoiler = localStorage.getItem('mcu_spoiler_blur');
+        if (savedSpoiler === null || savedSpoiler === 'true') {
+          document.documentElement.classList.add('spoiler-blur-active');
+        }
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+        document.documentElement.classList.add('spoiler-blur-active');
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="./css/style.css" />
 </head>
 <body>
   <div class="app-shell">
     <header class="app-header">
       <div class="header-inner">
-        <div class="brand-row">
-          <span class="brand-kicker">AVENGERS: DOOMSDAY GUIDE</span>
+        <div class="header-top-bar">
+          <div class="brand-group">
+            <span class="brand-kicker">AVENGERS: DOOMSDAY</span>
+          </div>
+          <div class="header-utils" role="toolbar" aria-label="화면 설정 및 공유">
+            <label class="util-spoiler-toggle" title="스포일러 블러 켜기/끄기">
+              <input type="checkbox" id="spoiler-blur-toggle" checked />
+              <span>스포일러 가림</span>
+            </label>
+            <button
+              type="button"
+              id="theme-toggle-btn"
+              class="util-icon-btn"
+              aria-label="테마 전환"
+              title="다크/라이트 모드 전환"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-linecap="round" />
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              id="share-link-btn"
+              class="util-icon-btn"
+              aria-label="현재 화면 링크 공유"
+              title="현재 화면 링크 공유"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="title-row">
+          <h1 class="app-title">MCU 세계관 입문 연표</h1>
           <span class="universe-chip">지구-199999 (616) 기준</span>
         </div>
-        <h1 class="app-title">MCU 세계관 입문 연표</h1>
         <p class="app-subtitle">메인 지구 연대기를 중심으로 멀티버스 분기, 6대 영웅 세력, 인물별 생애를 한눈에 정리합니다.</p>
         <div id="header-stats" class="header-stats" aria-label="요약 통계"></div>
       </div>
@@ -64,6 +134,8 @@
       </div>
     </main>
   </div>
+
+  <div id="app-toast" class="app-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <script type="module" src="./js/app.js"></script>
 </body>

@@ -133,6 +133,7 @@ export async function loadAllData() {
       ...e,
       sort_order: Number(e.sort_order) || 0,
       char_ids: splitPipe(e.char_ids),
+      is_spoiler: String(e.is_spoiler).toLowerCase() === 'true',
     }))
     .sort((a, b) => a.sort_order - b.sort_order);
 

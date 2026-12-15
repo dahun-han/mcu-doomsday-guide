@@ -1,5 +1,10 @@
 import { escapeHtml, getInitials, bindImageFallbacks } from '../csvLoader.js';
 
+function isSpoilerStatus(status) {
+  if (!status) return false;
+  return status.includes('사망') || status.includes('은퇴') || status.includes('신격화');
+}
+
 function getStatusClass(status) {
   if (!status) return '';
   if (status.includes('사망')) return 'status-dead';
@@ -46,6 +51,7 @@ function buildCharacterGroupsHtml(data, selectedFactionId, searchQuery) {
               .map((ch) => {
                 const firstMovie = data.movieMap.get(ch.first_movie_id);
                 const statusCls = getStatusClass(ch.status);
+                const statusSpoiler = isSpoilerStatus(ch.status);
                 return `
                   <article
                     class="char-card"
@@ -70,7 +76,7 @@ function buildCharacterGroupsHtml(data, selectedFactionId, searchQuery) {
                         <div class="badge-row">
                           <span class="mini-badge faction">${escapeHtml(faction.name)}</span>
                           ${ch.is_legacy ? '<span class="mini-badge legacy">과거 핵심</span>' : ''}
-                          <span class="mini-badge ${statusCls}">${escapeHtml(ch.status)}</span>
+                          <span class="mini-badge ${statusCls}${statusSpoiler ? ' spoiler-target' : ''}"${statusSpoiler ? ' tabindex="0" role="button" title="클릭하여 스포일러 확인"' : ''}>${escapeHtml(ch.status)}</span>
                           <span class="mini-badge">${escapeHtml(ch.origin_universe)}</span>
                         </div>
                       </div>
@@ -201,6 +207,20 @@ export function renderCharacters(container, context) {
         state.characters.selectedFactionId = 'ALL';
         state.characters.searchQuery = '';
         actions.render();
+      });
+    });
+
+    scopeEl.querySelectorAll('.spoiler-target').forEach((el) => {
+      const toggleReveal = () => {
+        if (!document.documentElement.classList.contains('spoiler-blur-active')) return;
+        el.classList.toggle('revealed');
+      };
+      el.addEventListener('click', toggleReveal);
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleReveal();
+        }
       });
     });
 
